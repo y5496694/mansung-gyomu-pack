@@ -1337,8 +1337,8 @@
   "narae_gyomoo_portal": {
     "repository": "y5496694/narae_gyomoo_portal",
     "branch": "main",
-    "commit": "2ea928caf9a49976b8ab206fdcbddc4a7ca77b07",
-    "url": "https://github.com/y5496694/narae_gyomoo_portal/commit/2ea928caf9a49976b8ab206fdcbddc4a7ca77b07",
+    "commit": "26ea8d0952648e6ce9ecc41fb577fa4e7acd09a1",
+    "url": "https://github.com/y5496694/narae_gyomoo_portal/commit/26ea8d0952648e6ce9ecc41fb577fa4e7acd09a1",
     "files": {
       ".gitattributes": "9737cffbce84be19cba0d777b237b67d669ec27c9c4611edaa20edbfb653117a",
       ".github/workflows/final-actions.yml": "c92a3229d5896ec62281a32f3ab22de20126ae58c3cbeb7dc4d4414ad0c29ef3",
@@ -1360,8 +1360,8 @@
       "skills/narae-gyomu-edufine/references/wxs-cli.md": "755376fb99df177d89919a9a084993c647ca60de7d9ac6eb537a6a25f066ffd1",
       "skills/narae-gyomu-edufine/SKILL.md": "2e42480633224ba2103043af8da8c8f1c61e735758e8bd75237566af4d3142a7",
       "skills/narae-gyomu-neis/agents/openai.yaml": "a958e1cc2f284035ab49cd44185030da56f25a1cb4ab584dd20cd4b7a469d05e",
-      "skills/narae-gyomu-neis/references/leave-draft.md": "21a13a6f20183a031da47469da275eae797a5a1b162f6e6909722642fb166bf0",
-      "skills/narae-gyomu-neis/SKILL.md": "01c6ad927e65e4382e275da00665fce92311b51ea351e0e7072981e178c0a6ba",
+      "skills/narae-gyomu-neis/references/leave-draft.md": "d7f712c19e3e618851ceb39d9a48c37c01d09f2f114a6e90898bc19b33a212b0",
+      "skills/narae-gyomu-neis/SKILL.md": "9648208c849e568c8f81a89055308aeb705241c7c5daff61b832ee66a873e943",
       "skills/narae-gyomu-work-portal/agents/openai.yaml": "93be3677cc873216496a256bf587fa6a87e8116daae776039dccea6401e1651a",
       "skills/narae-gyomu-work-portal/references/local-certificate.md": "979cfb7cb3208c6d8d701fa0f1e008ba7c659ddc4fedfbf267ea59aabe1f2236",
       "skills/narae-gyomu-work-portal/references/login.md": "e25e9a73d16c0f1e3551f1b9bbfa978d459db97c5d3eebe65229d1b1f7869770",
